@@ -2,7 +2,7 @@ This extension allows CSS styles to be applied to lists (HTML \<ol>, \<ul> and \
 
 The approach is a little idiosyncratic, and you may find the [examples below](#example-usage) simpler than the actual explanation.
 
-The extension works as follows: it recognises one-line blocks (paragraphs) of the form `/{...}` in the markdown document, where `...` is a set of CSS class/attributes (as per the [`attr_list` syntax](https://python-markdown.github.io/extensions/attr_list/).) These become empty, invisible elements in the output HTML (not shown due to the CSS declaration `display: none`). By attaching CSS classes/attributes to these invisible elements, you can use them to style subsequent, visible elements, particularly lists, using the CSS sibling selector `+`.
+The extension works as follows: it recognises one-line paragraphs (markers) of the form `/{...}` in the markdown document, containing CSS classes/attributes as per the [`attr_list` syntax](https://python-markdown.github.io/extensions/attr_list/). The markers become empty, invisible elements in the output HTML (not shown due to the CSS declaration `display: none`, but logically present). By attaching CSS classes/attributes to these invisible elements, you can use them to style subsequent, visible elements, particularly lists, using the CSS sibling selector `+`.
 
 The extension will be loaded in the following cases:
 
