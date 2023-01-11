@@ -1,8 +1,10 @@
 # The `lamarkdown.ext.markers` extension
 
-This extension enables a CSS hack, useful in particular for styling \<ol> and \<ul> elements generated from Markdown lists. These elements have no direct representation in `.md` files, and so there is nothing (normally) to attach attributes to, even with the `attr_list` `{...}` syntax.
+This extension allows CSS styles to be applied to lists (HTML \<ol>, \<ul> and \<dl> elements), e.g., to set the numbering scheme to letters or Roman numerals (rather than Arabic numbers). Markdown does not (otherwise) have a means of doing this.
 
-The markers extension recognises one-line blocks of the form `/{...}`. It makes the resulting elements invisible (with the CSS declaration `display: none`). However, you can attach attributes to them, and if placed before a list, you can style the list using the CSS sibling selector `+`.
+The approach is a little idiosyncratic. This extension recognises one-line blocks of the form `/{...}`, where `...` is a set of CSS class/ID/attributes (as per the [`attr_list` syntax](https://python-markdown.github.io/extensions/attr_list/).) These blocks become invisible elements in the HTML (by means of the CSS declaration `display: none`). By attaching CSS classes/attributes to these invisible elements, you can use them to style _subsequent_ elements, particularly lists, using the CSS sibling selector `+`.
+
+This extension will be loaded in the following cases:
 
 * By default if you have no build files;
 
