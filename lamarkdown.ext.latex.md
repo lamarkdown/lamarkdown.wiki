@@ -94,7 +94,7 @@ la.extension('lamarkdown.ext.latex', pdf_svg_converter = 'my-custom-converter in
 
 Lamarkdown also supports two methods of inserting the SVG image into the output HTML:
 
-1. It can insert an `<img>` tag, containing the SVG as a long base64 `data:` URI.
+1. It can insert an `<img>` tag, containing the SVG as a base64 `data:` URI.
 
     ```python
     import lamarkdown as la
@@ -110,9 +110,9 @@ Lamarkdown also supports two methods of inserting the SVG image into the output 
 
 There may not be much to distinguish these two approaches from a practical point of view.
 
-## Configuration options
+## Configuration option reference
 
-`lamarkdown.ext.latex` supports the following configuration options:
+Here's a full list of supported config options:
 
 * `build_dir`: the location to write Latex's various temporary/intermediate files. By default, Lamarkdown creates a directory called `build` for this purpose.
 
@@ -124,6 +124,16 @@ There may not be much to distinguish these two approaches from a practical point
 
 * `prepend`: any common Latex code (by default, none) to be added to the front of each Latex snippet, immediately after `\documentclass{...}`. You can use this to add common packages (e.g., "`\usepackage[default]{opensans}`"), define "`\newcommand`"s, etc.
 
+    ```python
+    import lamarkdown as la
+    la.extension('lamarkdown.ext.latex', 
+        prepend = r'''
+            \usepackage[default]{opensans}
+            \newcommand{\mycmd}{xyz}
+        '''
+    )
+    ```
+
 * `doc_class`: the `documentclass` to use when not explicitly given. By default, this is `standalone`.
 
 * `doc_class_options`: options to be passed to the `documentclass`, as a single string (comma-separated, as per Latex syntax). By default, this is empty.
@@ -131,9 +141,8 @@ There may not be much to distinguish these two approaches from a practical point
 * `strip_html_comments`: `True` (the default) to remove HTML-style comments `<!-- ... -->` from within Latex code, for consistency with the rest of the `.md` file. If `False`, such comments will be considered ordinary text and passed to the Latex compiler, for whatever it will make of them. The normal Latex `%` comments are available in either case.
 
 For example (in your [build file](./BuildFiles)):
-```{.python}
+```python
 import lamarkdown as la
-
 la.extension('lamarkdown.ext.latex',
     tex = 'pdflatex',
     pdf_svg_converter = 'inkscape',
