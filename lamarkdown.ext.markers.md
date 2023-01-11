@@ -1,8 +1,10 @@
-This extension allows CSS styles to be applied to lists (HTML \<ol>, \<ul> and \<dl> elements), to set the numbering scheme to letters or Roman numerals (rather than Arabic numbers), or for some other stylistic purpose. Markdown does not (otherwise) have any means of doing this (since there is no overall list syntax to which you can attach a CSS class/attribute).
+This extension allows CSS styles to be applied to lists (HTML \<ol>, \<ul> and \<dl> elements), to set the numbering scheme to letters or Roman numerals (rather than Arabic numbers), or for some other stylistic purpose. Markdown does not (otherwise) have any means of doing this, since there is no overall list syntax to which you can attach a CSS class/attribute.
 
-The approach is a little idiosyncratic. This extension recognises one-line blocks of the form `/{...}`, where `...` is a set of CSS class/attributes (as per the [`attr_list` syntax](https://python-markdown.github.io/extensions/attr_list/).) These become empty, invisible elements in the output HTML (not shown due to the CSS declaration `display: none`). By attaching CSS classes/attributes to these invisible elements, you can use them to style subsequent, visible elements, particularly lists, using the CSS sibling selector `+`.
+The approach is a little idiosyncratic, and you may find the [examples below](#example-usage) simpler than the actual explanation.
 
-This extension will be loaded in the following cases:
+The extension works as follows: it recognises one-line blocks (paragraphs) of the form `/{...}` in the markdown document, where `...` is a set of CSS class/attributes (as per the [`attr_list` syntax](https://python-markdown.github.io/extensions/attr_list/).) These become empty, invisible elements in the output HTML (not shown due to the CSS declaration `display: none`). By attaching CSS classes/attributes to these invisible elements, you can use them to style subsequent, visible elements, particularly lists, using the CSS sibling selector `+`.
+
+The extension will be loaded in the following cases:
 
 * By default if you have no build files;
 
