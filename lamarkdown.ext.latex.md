@@ -64,7 +64,7 @@ Here is a complete example `.md` file with embedded Latex:
 
 ## Processing and embedding
 
-Lamarkdown invokes `xelatex` or `pdflatex` (or any other command of your choosing) to compile each separate Latex snippet:
+Lamarkdown invokes `xelatex` (by default), or `pdflatex`, or any other command of your choosing, to compile each separate Latex snippet:
 
 ```python
 import lamarkdown as la
@@ -78,7 +78,7 @@ la.extension('lamarkdown.ext.latex', tex = 'my-custom-tex in.tex out.pdf')
 
 Compiling Latex can add significantly to the total compilation time of the markdown document. Therefore, if [live updating](./LiveUpdating) is enabled, Lamarkdown caches the output of `xelatex`/`pdflatex`, and only reruns the command if/when there are changes to the Latex code (or various configuration options).
 
-These commands produce PDF output, which cannot be directly embedded in HTML. Therefore, Lamarkdown converts it to scalable vector graphics (SVG) using `dvisvgm`, `pdf2svg`, `inkscape` or (again) another command of your choosing.
+These commands produce PDF output, which cannot be directly embedded in HTML. Therefore, Lamarkdown converts it to scalable vector graphics (SVG) using `dvisvgm` (by default), `pdf2svg`, `inkscape` or (again) another command of your choosing.
 
 ```python
 import lamarkdown as la
