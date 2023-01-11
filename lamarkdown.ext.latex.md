@@ -1,5 +1,3 @@
-# The `lamarkdown.ext.latex` extension
-
 This extension allows markdown authors to embed Latex environments, and complete Latex documents. The Latex code is compiled (using an external command) to PDF, which is converted to SVG (scalable vector graphics) and embedded into the output HTML, using either an `<svg>` or `<img>` element.
 
 The extension (and hence the Latex syntax) is enabled in the following cases:
