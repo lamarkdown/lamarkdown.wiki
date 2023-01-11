@@ -2,7 +2,7 @@
 
 This extension allows CSS styles to be applied to lists (HTML \<ol>, \<ul> and \<dl> elements), to set the numbering scheme to letters or Roman numerals (rather than Arabic numbers), or for some other stylistic purpose. Markdown does not (otherwise) have any means of doing this (since there is no overall list syntax to which you can attach a CSS class/attribute).
 
-The approach is a little idiosyncratic. This extension recognises one-line blocks of the form `/{...}`, where `...` is a set of CSS class/attributes (as per the [`attr_list` syntax](https://python-markdown.github.io/extensions/attr_list/).) These become empty \<div> elements in the output HTML document, but are not shown on-screen (due to the CSS declaration `display: none`). By attaching CSS classes/attributes to these elements, you can use them to style subsequent, visible elements, particularly lists, using the CSS sibling selector `+`.
+The approach is a little idiosyncratic. This extension recognises one-line blocks of the form `/{...}`, where `...` is a set of CSS class/attributes (as per the [`attr_list` syntax](https://python-markdown.github.io/extensions/attr_list/).) These become empty, invisible elements in the output HTML (not shown due to the CSS declaration `display: none`). By attaching CSS classes/attributes to these invisible elements, you can use them to style subsequent, visible elements, particularly lists, using the CSS sibling selector `+`.
 
 This extension will be loaded in the following cases:
 
@@ -46,7 +46,7 @@ la.doc()
 
 The numbers 1, 2 and 3 are still required in the above markdown to create the list in the first place, but the actual HTML will display (a), (b), (c); or (i), (ii), (iii); etc.
 
-You can exert more arbitrary control my specifying CSS rules yourself:
+You can exert more arbitrary control by specifying CSS rules yourself:
 
 ```python
 import lamarkdown as la
