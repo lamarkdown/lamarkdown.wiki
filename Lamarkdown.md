@@ -1,5 +1,3 @@
-# Lamarkdown
-
 Lamarkdown is a command-line markdown document compiler based on [Python-Markdown](https://python-markdown.github.io/).
 
 The intent is to provide a tool comparable to Latex, but with the Markdown and HTML formats in
