@@ -19,7 +19,7 @@ This extension lets authors insert computed values into documents, with inline e
     import lamarkdown as la
     la.extension('lamarkdown.ext.eval', 
         replace = { publisher: "Example Inc.", 
-                    licence: "CC BY 4.0" }
+                    licence: "CC-BY-4.0" }
     )
     ```
     ```markdown
