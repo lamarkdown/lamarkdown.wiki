@@ -50,7 +50,7 @@ You can exert more arbitrary control by specifying CSS rules yourself:
 
 ```python
 import lamarkdown as la
-la.extensions('lamarkdown.ext.markers')
+la.extension('lamarkdown.ext.markers')
 la.css('''
     .boxed + ul, .boxed + ol {
         border: 1px solid black;
