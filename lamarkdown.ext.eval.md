@@ -1,5 +1,3 @@
-# The `lamarkdown.ext.eval` extension
-
 This extension lets authors insert computed values into documents, with inline expressions of the form `` $`...` `` (or ``` $``...`` ```, etc). There are two approaches to doing this:
 
 1.  Users can supply a `dict` of replacement values via the `replace` config option. The extension will look up the text occurring in `` $`...` `` in the dict. If that text is a key in the dict, the whole expression is replaced by the corresponding dict value.
