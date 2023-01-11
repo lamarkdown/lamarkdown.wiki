@@ -18,9 +18,9 @@ In Lamarkdown, you can determine which extensions you want to use in several way
 
 * Lamarkdown provides some of its own extensions:
 
-    * [`lamarkdown.ext.eval`](Ext/Eval) lets you insert the result of a Python expression using `` $`...` ``.
-    * [`lamarkdown.ext.latex`](Ext/Latex) lets you insert Latex code, to be compiled, converted to SVG, to be embedded in the output HTML.
-    * [`lamarkdown.ext.markers`](Ext/Markers) lets you create empty, non-displayed HTML `<div>` elements to facilitate certain styling hacks (e.g., based on CSS sibling element selectors).
+    * [`lamarkdown.ext.eval`](lamarkdown.ext.eval) lets you insert the result of a Python expression using `` $`...` ``.
+    * [`lamarkdown.ext.latex`](lamarkdown.ext.latex) lets you insert Latex code, to be compiled, converted to SVG, to be embedded in the output HTML.
+    * [`lamarkdown.ext.markers`](lamarkdown.ext.markers) lets you create empty, non-displayed HTML `<div>` elements to facilitate certain styling hacks (e.g., based on CSS sibling element selectors).
     * [`lamarkdown.ext.sections`](Ext/Sections) lets you place "`---`" dividers in order to partition a document into `<section>` elements (e.g., for use with [RevealJS](https://revealjs.com/)).
 
 * A separate package called [PyMdown Extensions](https://facelessuser.github.io/pymdown-extensions/) provides a range of other specialist extensions. Lamarkdown has a dependency on PyMdown Extensions, so you should be able to use these without too much trouble.
