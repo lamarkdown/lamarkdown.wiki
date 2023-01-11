@@ -32,8 +32,8 @@ changes made to `mydocument.md`, until you press Ctrl+C in the terminal.
 
 For more advanced usage, see the following:
 
-* [Build Files](./BuildFiles)
-* [Embedded Latex](Ext/Latex)
-* [Extensions](./Extensions)
-* [Live Updating](./LiveUpdating)
-* [Variants](./Variants)
+* [Build Files](Build-Files)
+* [Embedded Latex](lamarkdown.ext.latex)
+* [Extensions](Extensions)
+* [Live Updating](Live-Updating)
+* [Variants](Variants)
