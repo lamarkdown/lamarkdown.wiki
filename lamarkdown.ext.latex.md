@@ -23,7 +23,7 @@ The extension (and hence the Latex syntax) is enabled in the following cases:
 
 The standard Latex syntax is well beyond the scope of this documentation, but there are two approaches to embedding Latex code using Lamarkdown:
 
-1. You can write a complete Latex document within your `.md` file. It must begin with "`\documentclass{...}`", contain "`\begin{document}`" and end with "`\end{document}`".
+1. You can write a complete Latex document within your `.md` file. It must begin with `\documentclass{...}`, contain `\begin{document}` and end with `\end{document}`.
 
     ```markdown
     # My Document
@@ -57,7 +57,7 @@ The standard Latex syntax is well beyond the scope of this documentation, but th
     ```
 Both forms must begin on a new line (though not necessarily a new paragraph).
 
-Both forms also accept an [attribute list](https://python-markdown.github.io/extensions/attr_list/), on a new line and enclosed in braces, _after_ the closing `\end{...}`. This will attach HTML attributes to the resulting HTML output element, and may be important for accessibility (among other things). For instance, if your Latex code represents a diagram, you could write "`{ alt="My Diagram" }`" at the bottom.
+Both forms also accept an [attribute list](https://python-markdown.github.io/extensions/attr_list/), on a new line and enclosed in braces, _after_ the closing `\end{...}`. This will attach HTML attributes to the resulting HTML output element, and may be important for accessibility (among other things). For instance, if your Latex code represents a diagram, you could write `{ alt="My Diagram" }` at the bottom.
 
 Here is a complete example `.md` file with embedded Latex:
 
