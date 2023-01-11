@@ -120,7 +120,7 @@ Here's a full list of supported config options:
 
 * `embedding`: either `data_uri` (to use an `<img>` element with a `data:` URI), or `svg_element`.
 
-* `prepend`: any common Latex code (by default, none) to be added to the front of each Latex snippet, immediately after `\documentclass{...}`. You can use this to add common packages (e.g., "`\usepackage[default]{opensans}`"), define "`\newcommand`"s, etc.
+* `prepend`: any common Latex code (by default, none) to be added to the front of each Latex snippet, immediately after `\documentclass{...}`. You can use this to add common packages (e.g., `\usepackage[default]{opensans}`), define `\newcommand`s, etc.
 
     ```python
     import lamarkdown as la
