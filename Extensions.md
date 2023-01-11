@@ -1,5 +1,3 @@
-# Extensions
-
 Markdown syntax is not well-standardised, and Python-Markdown has an [extension system](https://python-markdown.github.io/extensions/) (which Lamarkdown provides access to). Extensions essentially modify the markdown language.
 
 In Lamarkdown, you can determine which extensions you want to use in several ways:
