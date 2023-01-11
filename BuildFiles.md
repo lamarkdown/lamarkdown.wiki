@@ -35,7 +35,7 @@ And you can disable loading of the two normally-automatic build files using `-B`
 
 A simple build file may look like this:
 
-```{.python}
+```python
 import lamarkdown as la
 la.doc()
 la.css(r'''
