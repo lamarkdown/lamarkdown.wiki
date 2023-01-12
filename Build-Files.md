@@ -61,6 +61,22 @@ There are a few more high-level bundles of settings:
 
 * `cmd()`: Adds CSS styling for example UNIX/Windows/other command-lines.
 
+    ```python
+    import lamarkdown as la
+    la.cmd()
+    ```
+    ```markdown
+    # Markdown Document
+    
+    `./gradlew run`
+    {.wincmd}
+
+    `./configure`
+    `make`
+    `make install`
+    {.unixcmd}
+    ```
+
 * `code()`: Adds CSS styling for syntax-highlighted code (as produced by [Pygments](https://pygments.org/), which is invoked through either the [`codehilite`](https://python-markdown.github.io/extensions/code_hilite/) or [`pymdownx.superfences`](https://facelessuser.github.io/pymdown-extensions/extensions/superfences/) extensions).
 
     (This is essentially a single fixed syntax highlighting theme. You can use any other colour scheme via the `css()` or `css_files()` functions below, perhaps generated from the [`pygmentize` command](https://pygments.org/docs/cmdline/) with the `-S` switch.)
